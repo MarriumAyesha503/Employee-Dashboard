@@ -1,0 +1,11 @@
+@EmployeeDashboard.RestApi_HostAddress = http://localhost:5150
+
+GET {{EmployeeDashboard.RestApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{EmployeeDashboard.RestApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeDashboard.Bff/EmployeeDashboard.Bff.csproj" />
+  <Project Path="EmployeeDashboard.RestApi/EmployeeDashboard.RestApi.csproj" />
+</Solution>
